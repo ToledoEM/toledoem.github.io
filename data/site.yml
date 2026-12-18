@@ -231,6 +231,13 @@ projects:
 papers:
 - year: 2026
   entries:
+  - title: SorCS2 controls Wnt signaling homeostasis during neurodevelopment by regulating Ror2 activity and trafficking
+    url: https://doi.org/10.1038/s41467-026-79938-z
+    authors: Alena Salašová, Lucie Kuncová, Chika Yokota, Kasper Kjær-Sørensen, Anna Catharina Navis, Stella Nolte, Ondřej Bernatík, Enrique M Toledo, Josef Lavický, Jan Krivanek, Manuel Varas-Godoy, Emma R Andersson, Claus Oxvig, Vítězslav Bryja, Ernest Arenas, Anders Nykjær
+    journal: Nature Communications
+    links:
+    - label: PubMed
+      url: https://pubmed.ncbi.nlm.nih.gov/43206424/
   - title: The perineurium integrates leptin with its sympathetic outflow to protect against obesity
     url: https://www.nature.com/articles/s42255-026-01555-3
     authors: Gitalee Sarker, Emma Haberman, Anandhakumar Chandran, Thomas Monfeuga, Cyrielle Maroteau, Sofia Lundh, David S Oliveira, Andrea Raimondi, Karin Ziegler, Tiago Gomes, Tiago N Cordeiro, Karishma Parekh, Emilia Schmid, Paola Fernández-Sanmartín, Alina Griebel, Noelia Martinez-Sanchez, Bernardo A Arús, Samson W Cheung, Yitao Zhu, Michal Shaked, Sarah C L Knowles, Stefan Hanns Engelhardt, Matteo Iannacone, Philipp E Scherer, Miguel López, Enrique M Toledo, Ana Domingos
@@ -253,12 +260,6 @@ papers:
     url: https://physoc.onlinelibrary.wiley.com/doi/10.1113/JP290024
     authors: Ni Li, Chenchen Zhang, Mengying Xu, YoonYoung Choi, Davi Sidarta-Oliveira, Ruirui Dong, Xinyu Hu, Enrique M Toledo, Cesar A Prada-Medina, Finbar Argus, Kun Liu, Mingyu Li, Linna Zhou, Hagan Bayley, Corey Smith, Chris Denning, Ana I Domingos, Guoliang Hao, Dan Li, David J Paterson
     journal: The Journal of Physiology
-  - title: SorCS2 controls Wnt signaling homeostasis during neurodevelopment by regulating Ror2 activity and trafficking
-    url: https://www.biorxiv.org/content/10.64898/2026.10.10.758224v1.abstract
-    authors: Alena Salašová, Lucie Kuncová, Chika Yokota, Kasper Kjær-Sørensen, Anna Catharina Navis, Stella Nolte, Ondřej Bernatík, Enrique M Toledo, Josef Lavický, Jan Krivanek, Manuel Varas-Godoy, Emma R Andersson, Claus Oxvig, Vítězslav Bryja, Ernest Arenas, Anders Nykjær
-    journal: bioRxiv
-    badges:
-    - text: Preprint
   - title: Functionally Mature Bioengineered Human Skeletal Muscle Tissues Capture Essential Aspects of Glucose Metabolism
     url: https://www.biorxiv.org/content/10.64898/2026.01.16.698404v1.abstract
     authors: Carlos Henriquez-Olguin, Martina Kubec Højfeldt, Christopher Thomas Andrew Lewis, Jesper B. Birk, Tianfang Wang, Zelin Li, Pia Jensen, Pauline Blomquist, Bo Falck Hansen, Roberto Meneses-Valdes, Enrique Toledo, Jeb Hogan, Zhe Wang, Charis-Patricia Segeritz, Jørgen Frank Pind Wojtaszewski, Thomas Elbenhardt Jensen, Anna Blois, Christian Pehmøller, Jonas Roland Knudsen
@@ -329,6 +330,27 @@ papers:
     authors: Marcela Bravo-Zehnder, Enrique M Toledo, Fabián Segovia-Miranda, Felipe G Serrano, María J Benito, Claudia Metz, Claudio Retamal, Alejandra Álvarez, Loreto Massardo, Nibaldo C Inestrosa, Alfonso González
     journal: Arthritis & Rheumatology
     vol: 67(1)
+- year: 2010
+  entries:
+  - title: Activation of Wnt signaling by lithium and rosiglitazone reduced spatial memory impairment and neurodegeneration in brains of an APPswe/PSEN1DeltaE9 mouse model of Alzheimer's disease
+    url: https://pubmed.ncbi.nlm.nih.gov/19621015/
+    authors: E M Toledo, N C Inestrosa
+    journal: Molecular Psychiatry
+    vol: 15(3)
+- year: 2009
+  entries:
+  - title: Calcium/calmodulin-dependent protein kinase type IV is a target gene of the Wnt/beta-catenin signaling pathway
+    url: https://pubmed.ncbi.nlm.nih.gov/19711354/
+    authors: Macarena S Arrázola, Lorena Varela-Nallar, Marcela Colombres, Enrique M Toledo, Fernando Cruzat, Leonardo Pavez, Rodrigo Assar, Andrés Aravena, Mauricio González, Martín Montecino, Alejandro Maass, Servet Martínez, Nibaldo C Inestrosa
+    journal: Journal of Cellular Physiology
+    vol: 221(3)
+- year: 2008
+  entries:
+  - title: Wnt signaling in neuroprotection and stem cell differentiation
+    url: https://pubmed.ncbi.nlm.nih.gov/18786602/
+    authors: Enrique M Toledo, Marcela Colombres, Nibaldo C Inestrosa
+    journal: Progress in Neurobiology
+    vol: 86(3)
 connect:
 - label: GitHub
   handle: '@ToledoEM'
