@@ -13,6 +13,7 @@ site_name = "Enrique M. Toledo"
 site_url = "https://toledoem.github.io/"
 site_description = "Scientist working at the intersection of genomics, computational biology and target discovery."
 nav = [{ "Home" = "index.md" }]
+exclude_docs = "!/.well-known/"  # dotfiles are excluded by default; publish this one
 extra_css = ["assets/page_design.css"]
 extra_javascript = ["assets/design_code.js"]
 
