@@ -1,5 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap");
-/* Toledo for Zensical — generated from tokens.json + components/bundle.css. Edit those, not this. */
+/* Toledo for Zensical — generated from rendering/data/tokens.json + rendering/data/bundle.css. Edit those, not this. */
 /* ── Tokens (from tokens.json) ── */
 :root, [data-theme="light"] {
   --paper: #fafaf8;

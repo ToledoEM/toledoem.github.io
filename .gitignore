@@ -2,10 +2,5 @@ site/
 .cache/
 __pycache__/
 .DS_Store
-_development/
-CLAUDE*.md
-**/CLAUDE*.md
-.claude/
-**/.claude/
-design-system/*
-data/README.md
+rendering/README.md
+_dev/

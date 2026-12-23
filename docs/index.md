@@ -9,8 +9,8 @@ hide:
 
 <!-- The whole site is this one page. Layout is HTML styled by assets/page_design.css;
      behaviour comes from assets/design_code.js.
-     Projects, papers and connect links are NOT written here: edit data/site.yml.
-       Add a project: copy an entry under `projects:` in data/site.yml.
+     Projects, papers and connect links are NOT written here: edit rendering/data/site.yml.
+       Add a project: copy an entry under `projects:` in rendering/data/site.yml.
        Add a paper:   copy an entry under its year in `papers:` (add a new year block if needed).
      The loops below render that data. Hero and About text are edited in this file. -->
 

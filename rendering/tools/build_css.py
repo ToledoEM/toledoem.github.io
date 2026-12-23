@@ -1,11 +1,11 @@
-"""Regenerate docs/assets/page_design.css from design-system/tokens.json + design-system/components/bundle.css.
-Run from anywhere: python3 tools/build_css.py"""
+"""Regenerate docs/assets/page_design.css from rendering/data/tokens.json + rendering/data/bundle.css.
+Run from anywhere: python3 rendering/tools/build_css.py"""
 import json, re, os, sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DS = os.path.join(ROOT, "design-system")
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DS = os.path.join(ROOT, "rendering", "data")
 tok = json.load(open(f"{DS}/tokens.json"))
-bundle = open(f"{DS}/components/bundle.css").read()
+bundle = open(f"{DS}/bundle.css").read()
 
 # ── tokens -> css ────────────────────────────────────────────
 def color_block(theme):
@@ -119,7 +119,7 @@ def prefix_css(css):
     return walk(css)
 
 font_import = re.search(r"@import url\([^)]*\)\s*;", bundle).group(0)
-kit_css = (f"{font_import}\n/* Toledo for Zensical — generated from tokens.json + components/bundle.css. Edit those, not this. */\n"
+kit_css = (f"{font_import}\n/* Toledo for Zensical — generated from rendering/data/tokens.json + rendering/data/bundle.css. Edit those, not this. */\n"
            + tokens_css + bridge + "\n/* ── Components ── */\n" + prefix_css(bundle) + "\n")
 open(os.path.join(ROOT, "docs/assets/page_design.css"), "w").write(kit_css)
 print("wrote docs/assets/page_design.css")
