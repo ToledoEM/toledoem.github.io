@@ -120,6 +120,19 @@ projects:
     url: https://toledoem.github.io/emeansR/
   - label: GitHub ↗
     url: https://github.com/ToledoEM/emeansR
+- title: ESP32 DuckDNS Client
+  tags:
+  - Hardware
+  kicker: ESP32 · firmware
+  desc: A standalone dynamic DNS client on a microcontroller that keeps a DuckDNS domain pointed at home. Why? Because I can.
+  images:
+  - src: www/ducky_icon.png
+    alt: DuckDNS duck icon
+  links:
+  - label: Project
+    url: espduckdns/index.html
+  - label: GitHub ↗
+    url: https://github.com/ToledoEM/duckdns_esp32
 - title: HA Add-ons Playground
   tags:
   - Home Assistant
@@ -149,19 +162,6 @@ projects:
     url: https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FToledoEM%2Fhassio-addons-repository
   - label: GitHub ↗
     url: https://github.com/ToledoEM/hassio-addons-repository
-- title: ESP32 DuckDNS Client
-  tags:
-  - Hardware
-  kicker: ESP32 · firmware
-  desc: A standalone dynamic DNS client on a microcontroller that keeps a DuckDNS domain pointed at home. Why? Because I can.
-  images:
-  - src: www/ducky_icon.png
-    alt: DuckDNS duck icon
-  links:
-  - label: Project
-    url: espduckdns/index.html
-  - label: GitHub ↗
-    url: https://github.com/ToledoEM/duckdns_esp32
 - title: STL Shaper
   tags:
   - Creative
