@@ -1,0 +1,34 @@
+{% extends "main.html" %}
+
+{% block htmltitle %}
+  <title>404 - Page not found</title>
+{% endblock %}
+
+{% block content %}
+<div class="tm-root">
+  <nav class="tm-nav" aria-label="Sections">
+    <a class="tm-nav__brand" href="/">Enrique M Toledo</a>
+    <ul class="tm-nav__links">
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#papers">Papers</a></li>
+      <li><a href="/#connect">Connect</a></li>
+    </ul>
+  </nav>
+  <header class="tm-hero" id="top">
+    <div class="tm-hero__inner">
+      <div>
+        <p class="tm-eyebrow">Error 404</p>
+        <h1 class="tm-hero__name">Page not found</h1>
+        <p class="tm-lead">There is nothing at this address.</p>
+        <div class="tm-actions">
+          <a class="tm-btn tm-btn--primary" href="/">Back to home</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <footer class="tm-footer">
+    <span>© Enrique M. Toledo</span>
+    <span>Built with Zensical</span>
+  </footer>
+</div>
+{% endblock %}
