@@ -186,7 +186,7 @@ body:has(.tm-root) .md-content__button { display: none; }
 .md-typeset .tm-root .tm-chip[aria-pressed="true"] {background: var(--accent-soft); border-color: var(--accent); color: var(--accent);}
 .md-typeset .tm-root .tm-chip__count {color: var(--ink-3); font-weight: 400;}
 .md-typeset .tm-root .tm-chip[aria-pressed="true"] .tm-chip__count {color: var(--accent);}
-.md-typeset .tm-root .tm-grid {display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); grid-auto-flow: dense; gap: var(--space-5);}
+.md-typeset .tm-root .tm-grid {display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--space-5);}
 .md-typeset .tm-root .tm-card {position: relative; min-width: 0; display: flex; flex-direction: column; gap: var(--space-3);
   padding: var(--space-5); border-radius: var(--radius-lg);
   background: var(--surface); border: 1px solid var(--line);
