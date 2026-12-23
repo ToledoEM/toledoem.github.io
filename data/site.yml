@@ -2,6 +2,21 @@
 # Add a project: copy an entry under `projects`. Add a paper: copy an item under its year in `papers`.
 
 projects:
+- title: polyglota correct horse
+  tags:
+  - Utilities
+  - Selfhosting
+  - Home Assistant
+  kicker: Docker · Home Assistant · XKCD 936
+  desc: A self-hosted passphrase generator with word lists in 22 languages. You speak more than one language. Your passphrase should too.
+  images:
+  - src: img/logopolyglotacorrecthorse.png
+    alt: Smiling cartoon horse in a hexagon
+  links:
+  - label: Docs ↗
+    url: https://toledoem.github.io/polyglota-correct-horse/
+  - label: GitHub ↗
+    url: https://github.com/ToledoEM/polyglota-correct-horse
 - title: GNSS NTP Graphs
   tags:
   - Utilities
